@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aishwarya Singhal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <div class="left">Aishwarya Singhal</div>
+            <div class="right">
+                <ul>
+                  <li><a href="#home">Home</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#skills">Skills</a></li>
+                  <li><a href="#projects">Projects</a></li>
+                  <li><a href="#contact">Contact Me</a></li>
+                 </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section class="firstSection" id="home">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">Aishwarya Singhal</span>
+                <div>and I am a passionate</div>
+                <div>Web Developer</div>
+                <span id="element"></span>
+                <div class="resume_container">
+                  <a href="Aishwarya_resume.pdf" class="btn-style resume-btn" download target="_blank">
+                    Download Resume
+                  </a>
+
+                 <a href="https://www.linkedin.com/in/aishwarya-singhal-7697bb280" 
+                  class="btn-style linkedin-btn" target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+                 </a>
+                </div>
+
+            </div>
+            <div class="rightSection">
+                <img src="images/photo.jpg" alt="Profile">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="secondSection" id="about">
+            <h1>About Me</h1>
+            <p>B.Tech CSIT (Computer Science And Information Technology) student with hands-on experience in frontend web development and Python. Built responsive projects and enjoy converting ideas to polished user experiences.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skillsBox" id="skills">
+            <h2>Skills</h2>
+            <div class="skill-buttons">
+                <button class="btn">HTML</button>
+                <button class="btn">CSS</button>
+                <button class="btn">JAVASCRIPT</button>
+                <button class="btn">PYTHON</button>
+                <button class="btn">Excel</button>
+                <button class="btn">SQL</button>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+            <div class="container">
+                <div class="project-card">
+                    <img src="images/1.png" alt="Screenshot of Myntra Clone homepage project" class="image">
+                    <h3>Myntra Clone (Homepage)</h3>
+                    <p>Designed and developed the homepage of a Myntra clone using HTML and CSS, closely replicating the original layout and styling.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton" onclick="window.open('https://github.com/Aishwarya82186', '_blank')">Code</button>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="images/2.png" alt="Weather Forecast Website" class="image">
+                    <h3>Weather Forecast Website</h3>
+                    <p>Developed a dynamic weather forecast website providing real-time data, location-based forecasts, and intuitive user interface for enhanced user experience.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton" onclick="window.open('https://github.com/Aishwarya82186', '_blank')">Code</button>
+                    </div>
+                 </div>   
+                <div class="project-card">
+                    <img src="images/3.png" alt="Excel Sales Analysis Dashboard" class="image">
+                    <h3>Excel Sales Analysis Dashboard</h3>
+                    <p>Created an interactive Excel dashboard for sales analysis, enabling clear visualization of trends, performance metrics, and actionable insights.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton" onclick="window.open('https://github.com/Aishwarya82186', '_blank')">Code</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach me out using the form or through my contact info.</p>
+            <div class="contact-container">
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Email: 
+                    <i class="fas fa-envelope"></i> 
+                     <a href="mailto:aishwarya.singhal.csit.2022@miet.ac.in">
+                        aishwarya.singhal.csit.2022@miet.ac.in
+                    </a>
+                    </p>
+
+                  <p><i class="fab fa-linkedin"></i> 
+                  <a href="https://www.linkedin.com/in/aishwarya-singhal-7697bb280" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/aishwarya-singhal-7697bb280
+                  </a>
+                 </p>
+
+                 <p><i class="fab fa-github"></i> 
+                 <a href="https://github.com/Aishwarya82186" target="_blank" rel="noopener noreferrer">
+                 github.com/Aishwarya82186
+                 </a>
+                 </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Frontend Developer', 'Video Editor'],
+            typeSpeed: 50,
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
